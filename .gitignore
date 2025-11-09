@@ -1,0 +1,18 @@
+# Terraform変数ファイル（機密情報を含む可能性）
+*.tfvars
+
+# Terraform状態ファイル（リソースIDなどを含む）
+*.tfstate
+*.tfstate.backup
+
+# Terraformプラグインディレクトリ
+.terraform/
+
+# ローカルファイル
+.terraform.lock.hcl
+
+# GCPサービスアカウントキー
+terraform-key.json
+
+# AWSキーペア
+*.pem
